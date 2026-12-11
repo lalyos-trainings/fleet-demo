@@ -7,6 +7,6 @@ helm:
   releaseName: munich
   values:
     title: Servus!
-    body: Mochtest du nach hause? Change the BUUUUH release via github ....
-    color: Hotpink
+    body: Mochtest du nach hause? Jaaaaaaa! 🤘
+    color: limegreen
     fqdn: munich.k8z.eu
