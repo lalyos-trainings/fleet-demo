@@ -15,7 +15,7 @@ Fleet reads [`fleet.yaml`](fleet.yaml), fetches chart version `0.1.9` from `http
 The chart creates a Service and an Ingress. With the checked-in values, the ingress host is:
 
 ```text
-twelvefactor.twelvefactor.k3z.eu
+munich.k8z.eu
 ```
 
 This requires an ingress controller in the cluster and DNS for that hostname to point to it. To use your own domain, change `tld` in `fleet.yaml`; alternatively, set `fqdn` to a complete hostname. For example:
