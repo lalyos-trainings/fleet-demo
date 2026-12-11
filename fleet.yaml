@@ -1,0 +1,12 @@
+defaultNamespace: twelvefactor
+
+helm:
+  repo: https://chart.lalyo.sh
+  chart: 12factor
+  version: 0.1.9
+  releaseName: munich
+  values:
+    title: Servus!
+    body: Mochtest du nach hause? Change the helm release via github ....
+    color: Hotpink
+    fqdn: munich.k8z.eu
